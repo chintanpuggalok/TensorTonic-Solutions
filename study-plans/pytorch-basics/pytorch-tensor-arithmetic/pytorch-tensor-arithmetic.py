@@ -5,13 +5,13 @@ def tensor_op(x: torch.Tensor, y: torch.Tensor, op: str) -> torch.Tensor:
     Returns the operation result as a float32 tensor.
     """
     if(op=="add"):
-        return x+y
+        return torch.add(x,y)
     if(op=="multiply"):
-        return x*y
+        return torch.mul(x,y)
     if(op=="matmul"):
-        return x@y
+        return torch.matmul(x,y)
     if(op=="power"):
-        return x**y
+        return torch.pow(x,y)
     if(op=="max"):
-        return torch.maximum(x,y)
+        return torch.max(x,y)
     return null
